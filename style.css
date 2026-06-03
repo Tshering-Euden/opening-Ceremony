@@ -1,0 +1,138 @@
+body {
+  background-color: #F7F0F0;
+    font-family: "Arial";
+}
+div {
+  height: 650px;
+    width: 420px;
+    background-color: red;
+    text-align: center;
+    color: #ffffff;
+    margin: 40px auto;
+    padding: 20px 30px 40px; 
+    box-shadow: 2px 3px 8px black;
+    border-radius: 20px;
+    box-sizing: border-box;
+    
+}
+img {
+  height: 250px;
+    width: 250px;
+    margin-top: -10px;
+}
+#a{
+    font-size: 13px;
+    font-family: sans-serif;
+}
+h2 {
+  font-size: 50px;
+    color: gold;
+    font-family: cursive;
+    margin-top: -10px;
+}
+h1 {
+  font-size: 60px;
+    font-family: inherit;
+    margin-top: -40px;  
+}
+#b{
+    font-size: 16px;
+    color: goldenrod;
+    font-family: inherit; 
+}
+h3 {
+  font-size: 20px;
+}
+#c{
+    font-size: 16px;
+    color: goldenrod;
+    font-family: inherit; 
+    margin-top: -10px;
+}
+#d{
+    font-size: 12px;
+    margin-top: -5px;
+}
+
+/* media quaries */
+
+@media(min-width:320px){
+    div {
+      height: 520px;
+      width: 330px;
+      background-color: black;
+      text-align: center;
+    }
+    #a{
+        margin-top: 10px;
+        padding-bottom: 10px;
+        font-size: 10px;
+    }
+    h2 {
+      font-size: 35px;
+    }
+    h1 {
+      font-size: 45px;
+    }
+    img {
+      height: 200px;
+      width: 200px;
+    }
+    #b{
+      font-size: 14px;
+    }
+    h3 {
+      font-size: 18px;
+    }
+    #c{
+      font-size: 14px;
+    }
+    #d{
+      font-size: 10px;
+    }
+}
+    
+
+@media (min-width:320px) and (max-width:480px){
+    div {
+      width: 270px;
+      height: 299px;
+      font-size: 80px;
+      background-color: brown;
+    }
+    #a{
+        color: antiquewhite;
+        font-size: 7px;
+    }
+    h2 {
+      font-size: 17px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 19px;
+      padding: 20px;
+      
+    }
+    img {
+      height: 90px;
+      width: 90px;
+      margin-right: 5px;
+    }
+    #b{
+        font-size: 12px;
+        color: goldenrod;
+        margin-top: -10px;
+            
+    }
+    h3 {
+      font-size: 14px;
+      margin-top: 10px;
+      color: antiquewhite;
+    }
+    #c{
+        font-size: 10px;
+    }
+    #d{
+        font-size: 8px;
+    }
+}
